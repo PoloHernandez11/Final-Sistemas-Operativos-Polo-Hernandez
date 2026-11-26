@@ -39,8 +39,8 @@ proyecto-final/
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/USUARIO/NOMBRE-DEL-REPO.git
-   cd NOMBRE-DEL-REPO
+   git clone https://github.com/PoloHernandez11/Final-Sistemas-Operativos-Polo-Hernandez.git
+   cd Final-Sistemas-Operativos-Polo-Hernandez
    ```
 2. Dar permisos de ejecución:
    ```bash
